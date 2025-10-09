@@ -12,7 +12,7 @@
         <p>Um formulário de exemplo para demonstrar os diferentes 
         tipos de tributos.</p>
         <!-- Indica que vai ser um formulário de envio de dados -->
-        <form class="input-catalog-form">
+        <form class="input-catalog-form" action=".cadastro-sucesso.html">
             <section class="form-section">
                 <fieldset class="form-group">
                     <legend class="form-group-tittle">Dados Pessoais e Texto</legend>
@@ -36,34 +36,100 @@
                     <input type="url" id="site" name="site" class="form-input" placeholder="Busque um termo......">
                 </fieldset>
             </section>
+        <!--------------------------Opções e seleções------------------------------->
             <section class="form-section">
                 <fieldset class="form-group">
+                    <legend class="form-group-tittle">Opções e Seleções</legend>
+                    <label for="form-label">Qual a sua área de atuação?</label>
+                    <select id="area" name="area" class="form-select">
+                        <option value="volvo">Selecione uma opção</option>
+                        <option value="volvo">Front-end</option>
+                        <option value="saab">Back-end</option>
+                        <option value="fiat">Full- stack</option>
+                        <option value="audi">DevOps</option>
+                    </select>
+                </fieldset>
+            </section>
+        <!-- ---------------------------Especialidade (css, java, html)--------------------------- -->
+            <section class="form-section">
+                <fieldset class="form-group">
+                   <p class="form-label"></p>
+                    <div class="form-check">
+                        <input type="checkbox" name="tecnologia" id="html" value="html" checked>
+                        <label for="html">HTML</label>
+                    </div>
+
+                      <div class="form-check">
+                        <input type="checkbox" name="tecnologia" id="css" value="css" checked>
+                        <label for="html">CSS</label>
+                    </div>
+
+                      <div class="form-check">
+                        <input type="checkbox" name="tecnologia" id="javascript" value="javascript" checked>
+                        <label for="html">JavaScript</label>
+                    </div>
+<!-- -------------------------------------------------------------------------------------------- -->
+                    <p class="form-label">Qual seu nível de experiência?</p>
+                    <div class="form-check">
+                        <input type="radio" id="iniciante" name="experiencia" value="iniciante" checked>
+                        <label for="iniciante">Iniciante</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input type="radio" id="intermediario" name="experiencia" value="intermediario" checked>
+                        <label for="intermediario">intermediário</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input type="radio" id="avançado" name="experiencia" value="avançado" checked>
+                        <label for="avançado">Avançado</label>
+                    </div>
+                </fieldset>
+            </section>
+<!-- Valores númericos e intervalos  -->
+            <section class="form-section">
+                <fieldset class="form-group">
+                    <legend class="form-group-tittle">Valores Númericos e Intervalos</legend>
+                    <label for="idade" class="form-label">Idade:</label>
+                    <input type="number" id="idade" name="idade" class="form-input" min="18" max="120" step="1" value="18" required/>
+
+                    <label for="satisfacao" class="form-label">Satisfação</label>
+                    <input type="range" id="satisfacao" name="satisfacao" class="from-range" min="0" max="100" step="10" value="50"/>
+                </fieldset>
+            </section>
+            <!-- Datas e horas -->
+            <section class="form-section">
+                <fieldset class="form-group">
+                    <legend class="form-group-tittle">Datas e Horas</legend>
+
+                    <label for="data-nascimento" class="form-label">Data de Nascimento:</label>
+                    <input type="date" id="data-nascimento" name="data-nascimento" class="form-input">
                     
+                    
+                    <label for="hora-evento" class="form-label">Hora do Evento:</label>
+                    <input type="time" id="hora-evento" name="hora-evento" class="form-input">
+
+                    <label for="reuniao" class="form-label">Data e Hora da Reunião:</label>
+                    <input type="datatime-local" id="reuniao" name="reuniao" class="form-input" >
                 </fieldset>
             </section>
+<!-- ------------------------Arquivos e cores--------------------------------- -->
             <section class="form-section">
                 <fieldset class="form-group">
-
+                    <legend class="form-group-tittle">Arquivos e Cores</legend>
+                    <label for="cor-favorita" class="form-label">Cor Favorita:</label>
+                    <input type="file" id="foto-perfil" name="foto-perfil" class="form-file-input" accept="image/png , image/jpeg">
                 </fieldset>
             </section>
+            <!-- Controles de Formulario -->
             <section class="form-section">
                 <fieldset class="form-group">
-
-                </fieldset>
-            </section>
-            <section class="form-section">
-                <fieldset class="form-group">
-
-                </fieldset>
-            </section>
-            <section class="form-section">
-                <fieldset class="form-group">
-
-                </fieldset>
-            </section>
-            <section class="form-section">
-                <fieldset class="form-group">
-
+                    <legend class="form-group-tittle">Controles de Formulário</legend>
+                    <div class="form-controls">
+                        <input type="submit" value="Enviar Formulário" class="form-button submit-button">
+                        <input type="reset" value="Limpar Tudo" class="form-button reset-button">
+                        <input type="button" value="Botão Genérico" class="form-button action-button" onclick="alert('Botão clicado!')">
+                    </div>
                 </fieldset>
             </section>
 
